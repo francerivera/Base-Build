@@ -1,0 +1,24 @@
+{
+    "name": "01212026Seal",
+    "description": "pogi",
+    "symbol": "Suisei",
+    "image": "https://plum-glamorous-flyingfish-406.mypinata.cloud/ipfs/bafybeidllvg2nxlqpvhd3thiaom4cax2xllkfcu2b6gjlbn722alfy7wom",
+    "attributes": [
+        {
+            "trait_type": "event",
+            "value": "AARON"
+        },
+        {
+            "trait_type": "year",
+            "value": "2025"
+        },
+        {
+            "trait_type": "region",
+            "value": "Luzon"
+        },
+        {
+            "trait_type": "website",
+            "value": "selyo.quest"
+        }
+    ]
+}

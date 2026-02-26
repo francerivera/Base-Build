@@ -1,0 +1,40 @@
+{
+  "_format": "hh3-artifact-1",
+  "contractName": "DataTypes",
+  "sourceName": "contracts/DataTypes.sol",
+  "abi": [
+    {
+      "inputs": [],
+      "name": "dwight",
+      "outputs": [
+        {
+          "internalType": "uint256",
+          "name": "",
+          "type": "uint256"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "inputs": [],
+      "name": "jp",
+      "outputs": [
+        {
+          "internalType": "uint256",
+          "name": "",
+          "type": "uint256"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    }
+  ],
+  "bytecode": "0x6080604052604d5f5560636001553480156017575f5ffd5b5060d68060235f395ff3fe6080604052348015600e575f5ffd5b50600436106030575f3560e01c80631e76f1c9146034578063c1c84c4f14604e575b5f5ffd5b603a6068565b604051604591906089565b60405180910390f35b6054606e565b604051605f91906089565b60405180910390f35b60015481565b5f5481565b5f819050919050565b6083816073565b82525050565b5f602082019050609a5f830184607c565b9291505056fea2646970667358221220ede5dfce7d09c08d1c6f7f6cdd6d3559d89d9115d8a6686f16f6891ab906d8ad64736f6c634300081c0033",
+  "deployedBytecode": "0x6080604052348015600e575f5ffd5b50600436106030575f3560e01c80631e76f1c9146034578063c1c84c4f14604e575b5f5ffd5b603a6068565b604051604591906089565b60405180910390f35b6054606e565b604051605f91906089565b60405180910390f35b60015481565b5f5481565b5f819050919050565b6083816073565b82525050565b5f602082019050609a5f830184607c565b9291505056fea2646970667358221220ede5dfce7d09c08d1c6f7f6cdd6d3559d89d9115d8a6686f16f6891ab906d8ad64736f6c634300081c0033",
+  "linkReferences": {},
+  "deployedLinkReferences": {},
+  "immutableReferences": {},
+  "inputSourceName": "project/contracts/DataTypes.sol",
+  "buildInfoId": "solc-0_8_28-48d97fd39c0dd839181abc6cf9c18695c5934a2c"
+}
